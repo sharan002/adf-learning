@@ -4,6 +4,12 @@
 	"parameters": {
 		"factoryName": {
 			"value": "sharan-demo-adf"
+		},
+		"AzureDatabricks1_accessToken": {
+			"value": ""
+		},
+		"AzureDatabricks1_properties_typeProperties_existingClusterId": {
+			"value": "0724-152552-f841an59"
 		}
 	}
 }

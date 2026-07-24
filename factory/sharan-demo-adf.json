@@ -1,0 +1,15 @@
+{
+	"name": "sharan-demo-adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "uaenorth",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3329a3b1-db6b-40dd-8f07-0c0b85620fb5",
+		"tenantId": "68631296-d041-4bca-aae4-8cd9f2cb213c"
+	}
+}

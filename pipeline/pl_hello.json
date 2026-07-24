@@ -1,0 +1,36 @@
+{
+	"name": "pl_hello",
+	"properties": {
+		"activities": [
+			{
+				"name": "Set variable1",
+				"type": "SetVariable",
+				"dependsOn": [],
+				"policy": {
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"variableName": "OutputMessage",
+					"value": {
+						"value": "@concat('Message received: ', pipeline().parameters.InputMessage)",
+						"type": "Expression"
+					}
+				}
+			}
+		],
+		"parameters": {
+			"InputMessage": {
+				"type": "string",
+				"defaultValue": "Hello from Dev"
+			}
+		},
+		"variables": {
+			"OutputMessage": {
+				"type": "String"
+			}
+		},
+		"annotations": []
+	}
+}
